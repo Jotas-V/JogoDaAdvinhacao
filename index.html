@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Adivinhação</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <div id="boxShadow">
+    <header>
+        <h1>Bem vindo ao <strong><em id="efeitoRainbow">Jogo da Adivinhação!</em></strong></h1>
+        <p>O jogo consiste em, você chutar um número de 1 até 100 e rezar para acertar, <strong id="dica">boa
+                sorte</strong>.</p>
+    </header>
+    <main>
+        <input type="number" name="inputChute" id="inputChute" placeholder="Chuta aí">
+        <button type="button" onclick="validarChute()" id="botaoChutar">Chutar</button>
+            <p id="resultado"></p>
+            <p id="tentativasRestantes">Tentativas: 10</p>
+        <!-- <aside>
+            <h2>Escolha sua dificuldade!</h2>
+            <button type="button" id="facil" class="dificuldade">Fácil</button>
+            <button type="button" id="medio" class="dificuldade">Médio</button>
+            <button type="button" id="dificil" class="dificuldade">Difícil</button>
+            <button type="button" id="insanoEscondido" class="dificuldade">Insano</button> 
+        </aside> -->
+    </main>
+    <footer>
+        <p>&copy; Jotas</p>
+    </footer>
+    </div>
+</body>
+
+</html>
